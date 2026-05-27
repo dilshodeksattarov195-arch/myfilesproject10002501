@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "authstringify",
+        "uuid": 21110941,
+        "checksum": "lq23fr"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "production"
+    }
+}
